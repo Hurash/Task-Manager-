@@ -1,0 +1,5 @@
+{
+  "name": "Trello Type Task Manager",
+  "description": "A Trello-like board application to manage tasks in lists. This clone includes a feature to visually flag cards with upcoming or overdue due dates, helping users prioritize their work effectively.",
+  "requestFramePermissions": []
+}
